@@ -6,20 +6,22 @@
     <link rel="stylesheet" href="css/style.css">
     <title>Casa Nordului</title>
 </head>
-<body>
-    <div>
-        <h1>Casa Nordului 🏠</h1>
-        <p>Cat costa apartamentul?</p>
+<body id="body">
+    <div id="container">
+        <h1 id="text1">🏠 Casa Nordului</h1>
+        <p id="text2">Cat costa apartamentul?</p>
 
-        <label for="suprafata">Suprafata: m2</label><br>
-        <input type="number" id="suprafata">
-        <p class="error-msg">Suprafata e intre 20 și 300 m2</p>
+        <label id="label-suprafata" for="suprafata">Suprafata: m2</label><br>
+        <input type="text" id="suprafata">
+        <p id="error-msg1">Suprafata e intre 20 și 300 m2</p>
 
-        <label for="pretul">Pretul pe m2, euro</label><br>
-        <input type="number" id="pretul">
-        <p class="error-msg">Pretul pe m2 e intre 300 și 3000 euro</p>
+        <label id="label-pretul" for="pretul">Pretul pe m2, euro</label><br>
+        <input type="text" id="pretul">
+        <p id="error-msg2">Pretul pe m2 e intre 300 și 3000 euro</p>
 
         <button id="btn-calc">Calculează</button>
+
+        <div id="rezultat"></div>
     </div>
     <script src="js/app.js"></script>
 
