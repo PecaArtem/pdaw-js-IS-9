@@ -61,7 +61,7 @@
     border-color: #e63946;
 }
 
-#btn-calc {
+#btn-calc, #btn-reset {
     margin: 10px;
     border-radius: 5px;
     background-color: #3fa7d6;
@@ -71,9 +71,28 @@
     border: none;
 }
 
+#btn-reset {
+    background-color: #e63946;
+}
+
 #rezultat {
+    background-color: #f1f1f1;
+    color: #3fa7d6;
+    padding: 10px;
     margin: 10px;
     font-weight: bold;
     font-size: 18px;
+    display: none;
+}
+
+#rezultat {
+    background-color: #2a9d8f;
+    margin: 0 auto;
+    width: 302px;
+    border-radius: 5px;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
     display: none;
 }
